@@ -123,7 +123,7 @@ return [
         'featured_limit' => 8,
         'recent_limit' => 24,
         'pages_to_fetch' => 12,
-        'cache_minutes' => 10,
+        'cache_minutes' => 30,
         'zkill_url' => 'https://zkillboard.com/alliance/99012611/',
     ],
     'propaganda_archive' => [
